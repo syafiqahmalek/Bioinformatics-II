@@ -1,0 +1,31 @@
+{
+    "seed_protein": "RAD51",
+    "species": 9606,
+    "total_proteins": 21,
+    "protein_names": [
+        "RAD51",
+        "RAD51AP1",
+        "RPA1",
+        "BARD1",
+        "TP53",
+        "RAD52",
+        "H2AX",
+        "XRCC3",
+        "RAD54B",
+        "EXO1",
+        "PCNA",
+        "CHEK1",
+        "BABAM2",
+        "BRCC3",
+        "MND1",
+        "UBE2I",
+        "MRE11",
+        "MUS81",
+        "SUMO1",
+        "MAD2L2",
+        "FEN1"
+    ],
+    "required_score": 700,
+    "retrieval_date": "2026-12-05",
+    "number_of_interactions": 104
+}

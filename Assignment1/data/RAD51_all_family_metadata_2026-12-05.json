@@ -1,0 +1,39 @@
+{
+    "retrieval_date": "2026-12-05",
+    "seed_protein": "RAD51",
+    "number_of_families": 21,
+    "species": {
+        "human": 9606,
+        "mouse": 10090,
+        "rat": 10116,
+        "bovine": 9913,
+        "chicken": 9031,
+        "frog": 8355,
+        "zebrafish": 7955,
+        "fruit_fly": 7227
+    },
+    "total_sequences": 104,
+    "sequences_per_family": {
+        "RAD51": 3,
+        "RAD51AP1": 3,
+        "RPA1": 6,
+        "BARD1": 3,
+        "TP53": 7,
+        "RAD52": 3,
+        "H2AX": 4,
+        "XRCC3": 3,
+        "RAD54B": 3,
+        "EXO1": 4,
+        "PCNA": 8,
+        "CHEK1": 5,
+        "BABAM2": 7,
+        "BRCC3": 6,
+        "MND1": 5,
+        "UBE2I": 5,
+        "MRE11": 5,
+        "MUS81": 4,
+        "SUMO1": 6,
+        "MAD2L2": 7,
+        "FEN1": 7
+    }
+}
