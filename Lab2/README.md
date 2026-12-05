@@ -1,31 +1,30 @@
-
 # Bioinformatics Sequence Analysis
 
 ## Description
-This project is an integrated Streamlit application for protein analysis and pairwise sequence alignment.
+An integrated Streamlit application for protein sequence analysis and pairwise sequence alignment, developed as part of the Bioinformatics II (SECB3103) coursework.
 
 ## Features
 
-### Lab 1 - Protein Analysis
+### Lab 1 – Protein Analysis
 - Retrieve protein sequences using NCBI Entrez.
 - Display protein information.
 - Calculate sequence length.
 - Calculate molecular weight.
-- Calculate isoelectric point.
+- Calculate isoelectric point (pI).
 - Display amino acid composition.
 
-### Instruction 2 - Pairwise Sequence Alignment
-- Global alignment using Needleman-Wunsch algorithm.
-- Local alignment using Smith-Waterman algorithm.
-- Customizable match score.
-- Customizable mismatch score.
-- Customizable gap penalty.
-- Display alignment score.
+### Lab 2 – Pairwise Sequence Alignment
+- Perform global alignment using the Needleman-Wunsch algorithm.
+- Perform local alignment using the Smith-Waterman algorithm.
+- Customize match scores.
+- Customize mismatch scores.
+- Customize gap penalties.
+- Display alignment scores.
 - Display aligned sequences.
-- Display scoring matrix.
-- Highlight backtrace path.
+- Visualize scoring matrices.
+- Highlight alignment backtrace paths.
 
-## Technologies
+## Technologies Used
 - Python
 - Streamlit
 - Pandas
@@ -33,13 +32,15 @@ This project is an integrated Streamlit application for protein analysis and pai
 
 ## Installation
 
-Install dependencies:
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run Application
+## Running the Application
+
+Run the following command in your terminal:
 
 ```bash
 streamlit run app.py
