@@ -4,6 +4,7 @@ import streamlit as st
 import pandas as pd
 from Bio import Entrez, SeqIO
 from Bio.SeqUtils.ProtParam import ProteinAnalysis
+from Lab3.lab3 import render_lab3
 
 # ============================================================
 # APPLICATION CONFIGURATION
@@ -351,10 +352,11 @@ st.divider()
 # APPLICATION TABS
 # ============================================================
 
-tab1, tab2, tab3 = st.tabs([
+tab1, tab2, tab3, tab4 = st.tabs([
     "🧪 Lab 1 - Protein Analysis",
     "🧬 Lab 2 - Sequence Alignment",
-    "🧬 Assignment 1 - Network Analysis"
+    "🧬 Assignment 1 - Network Analysis",
+    "🧬 Lab 3 - Sequence Matching"
 ])
 
 
@@ -673,6 +675,13 @@ with tab3:
 
     runpy.run_path(str(assignment_app))
 
+# ============================================================
+# TAB 4: LAB 3 - SEQUENCE MATCHING
+# ============================================================
+
+with tab4:
+
+    render_lab3()
 
 # ============================================================
 # FOOTER
