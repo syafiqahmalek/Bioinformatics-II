@@ -11,6 +11,7 @@ This repository contains my lab exercises and assignments for the Bioinformatics
 
 - Lab 1 – Retrieval and Basic Analysis of Protein Sequence
 - Lab 2 – Bioinformatics Application
+- Lab 3 – Sequence Matching
 
 ## Technologies Used
 
